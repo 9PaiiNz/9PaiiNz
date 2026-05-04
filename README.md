@@ -3,7 +3,7 @@
 ### 🧑🏼‍💻IT-Scientist | 💻 Hobby-Developer
 - **Location:** Hamburg
 - **Age:** 23
-- **Techs:** Java | JavaScript | React | TypeScript | VueJs | Python | Lua
+- **Development:** Java | JavaScript | TypeScript | Python | Lua
 
 ### **Code creates worlds.**
 
